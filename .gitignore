@@ -1,0 +1,11 @@
+# Local Python environment and caches
+/.venv/
+__pycache__/
+*.py[cod]
+
+# Keep the compressed archive and ignore the extracted index
+/precomputed_data/*
+!/precomputed_data/wiki-rag-bm25.tar.gz
+
+# macOS metadata
+.DS_Store
